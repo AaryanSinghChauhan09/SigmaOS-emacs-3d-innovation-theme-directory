@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-innovation-theme-directory
 
-GitHub description is a placeholder; component scope remains unclassified.
+Emacs 3d innovation theme directory — theme/asset registry component for SigmaOS.
 
 ## Overview
 
