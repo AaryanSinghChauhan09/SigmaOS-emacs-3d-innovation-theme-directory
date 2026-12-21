@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-innovation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D innovation theme directory
 
 ## Component contract
 
