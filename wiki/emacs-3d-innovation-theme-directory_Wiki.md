@@ -4,7 +4,7 @@ Emacs 3D innovation theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-innovation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
